@@ -1,0 +1,79 @@
+[versions]
+activity = "1.13.0"
+agp = "9.1.0"
+angus = "2.0.5"
+angus-activation = "2.0.3"
+appcompat = "1.7.1"
+constraintlayout = "2.2.1"
+coordinatorlayout = "1.3.0"
+coroutine = "1.10.2"
+datastore = "1.2.1"
+fcm = "24.1.2"
+firestore = "25.1.4"
+fragment = "1.8.9"
+gms = "4.4.4"
+lifecycle = "2.10.0"
+jakarta-activation = "2.1.4"
+kotlin = "2.3.20"
+kotlin-serialization-json = "1.10.0"
+ksoup = "0.2.6"
+ksp = "2.3.4"
+ktor = "3.4.2"
+material = "1.14.0-alpha10"
+recyclerview = "1.4.0"
+room = "2.8.4"
+slf4j = "1.7.36"
+splashscreen = "1.2.0"
+
+[libraries]
+activity = { group = "androidx.activity", name = "activity-ktx", version.ref = "activity" }
+angus = { group = "org.eclipse.angus", name = "jakarta.mail", version.ref = "angus" }
+angus-activation = { group = "org.eclipse.angus", name = "angus-activation", version.ref = "angus-activation" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+coordinatorlayout = { group = "androidx.coordinatorlayout", name = "coordinatorlayout", version.ref = "coordinatorlayout" }
+coroutine-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutine" }
+coroutine-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutine" }
+coroutine-jvm = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core-jvm", version.ref = "coroutine" }
+datastore = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+fcm = { group = "com.google.firebase", name = "firebase-messaging-ktx", version.ref = "fcm" }
+firestore = { group = "com.google.firebase", name = "firebase-firestore-ktx", version.ref = "firestore" }
+fragment = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragment" }
+lifecycle = { group = "androidx.lifecycle", name = "lifecycle-runtime", version.ref = "lifecycle" }
+lifecycle-livedata = { group = "androidx.lifecycle", name = "lifecycle-livedata-core", version.ref = "lifecycle" }
+lifecycle-viewmodel = { group = "androidx.lifecycle", name = "lifecycle-viewmodel", version.ref = "lifecycle" }
+jakarta-activation = { group = "jakarta.activation", name = "jakarta.activation-api", version.ref = "jakarta-activation" }
+kotlin-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlin-serialization-json" }
+ksoup = { group = "com.fleeksoft.ksoup", name = "ksoup", version.ref = "ksoup" }
+ktor-client-android = { group = "io.ktor", name = "ktor-client-android", version.ref = "ktor" }
+ktor-client-content-negotiation = { group = "io.ktor", name = "ktor-client-content-negotiation", version.ref = "ktor" }
+ktor-client-core = { group = "io.ktor", name = "ktor-client-core", version.ref = "ktor" }
+ktor-client-logging = { group = "io.ktor", name = "ktor-client-logging", version.ref = "ktor" }
+ktor-serialization-kotlinx-json = { group = "io.ktor", name = "ktor-serialization-kotlinx-json", version.ref = "ktor" }
+ktor-serialization-kotlinx-xml = { group = "io.ktor", name = "ktor-serialization-kotlinx-xml", version.ref = "ktor" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+room = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+slf4j-android = { group = "org.slf4j", name = "slf4j-android", version.ref = "slf4j" }
+splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splashscreen" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+androidx-room = { id = "androidx.room", version.ref = "room" }
+google-gms = { id = "com.google.gms.google-services", version.ref = "gms" }
+google-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+
+[bundles]
+angus = ["angus", "angus-activation", "jakarta-activation"]
+bases = ["activity", "fragment"]
+coroutines = ["coroutine-android", "coroutine-core", "coroutine-jvm"]
+datas = ["datastore", "kotlin-serialization-json", "room", "room-ktx"]
+designs = ["constraintlayout", "coordinatorlayout", "material"]
+firebases = ["fcm", "firestore"]
+ktors = ["ktor-client-android", "ktor-client-content-negotiation", "ktor-client-core", "ktor-client-logging", "ktor-serialization-kotlinx-json", "ktor-serialization-kotlinx-xml", "slf4j-android"]
+lifecycles = ["lifecycle", "lifecycle-livedata", "lifecycle-viewmodel"]
